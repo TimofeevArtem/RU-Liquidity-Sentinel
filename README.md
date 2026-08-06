@@ -1,5 +1,5 @@
 # RU Liquidity Sentinel
-
+## Данный репозиторий является форком https://github.com/hxllmvdx/RU-Liquidity-Sentinel
 Система раннего предупреждения стресса ликвидности рублевого денежного рынка. MVP-архитектура ориентирована на 5-дневный интенсив, но разложена по production-like сервисам: ingestion/data, ML/analytics, API gateway, frontend dashboard и RAG/LLM analyst.
 
 ## Стек
